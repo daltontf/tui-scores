@@ -114,7 +114,7 @@ struct CompetitionNote {
 
 #[derive(Deserialize, Clone)]
 struct CompetitionSeries {
-    summary: String
+    summary: Option<String>
 }
 
 #[derive(Deserialize, Clone)]
@@ -285,7 +285,7 @@ fn event_to_render_props(json_event: &PayloadEvent) -> Option<RenderEventProps> 
                     if !result.is_empty() {
                         result.push_str(" ");
                     }
-                    result.push_str(&series.summary);
+                    result.push_str(&series.summary.clone().unwrap_or_default());
                 }
                 result
             },

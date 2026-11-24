@@ -55,7 +55,7 @@ fn create_base_event() -> PayloadEvent {
                   }  
                 ],
                 series: Some(CompetitionSeries {
-                    summary: "Not a series".into()
+                    summary: Some("Not a series".into())
                 }),
                 odds: vec![
                     CompetitionOdds {

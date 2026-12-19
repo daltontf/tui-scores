@@ -75,7 +75,7 @@ fn create_base_event() -> PayloadEvent {
 fn test_json_to_event() {
     let mut event = create_base_event();
 
-    assert_that!(event_to_render_props(&event)).get_some()
+    assert_that!(event_to_render_props(&event)).some()
         .satisfies(|it| &it.top_team, |it| { 
             it.is_equal_to("South Georgia Catfish"); })
         .satisfies(|it| &it.top_team_score, |it| { 
@@ -94,7 +94,7 @@ fn test_json_to_event() {
     event.competitions[0].status.type_.name = "STATUS_END_PERIOD".into();
     event.competitions[0].status.type_.short_detail = "End of 1st".into();
 
-    assert_that!(event_to_render_props(&event)).get_some()
+    assert_that!(event_to_render_props(&event)).some()
         .satisfies(|it| &it.top_team_score, |it| { 
             it.is_equal_to("41"); })
         .satisfies(|it| &it.bottom_team_score, |it| { 

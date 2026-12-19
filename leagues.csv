@@ -59,6 +59,7 @@
 "UEFA Europa League", "http://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard"
 "FIFA World Cup", "http://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard"
 "FIFA Women's World Cup", "http://site.api.espn.com/apis/site/v2/sports/soccer/fifa.wwc/scoreboard"
+"UEFA Women's Champions League", "http://site.api.espn.com/apis/site/v2/sports/soccer/uefa.wchampions/scoreboard"
 
 "Australian Football", "http://site.api.espn.com/apis/site/v2/sports/australian-football/afl/scoreboard"
 "National Rugby League (AUS)","http://site.api.espn.com/apis/site/v2/sports/rugby-league/3/scoreboard"
